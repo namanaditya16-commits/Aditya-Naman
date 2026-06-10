@@ -1,0 +1,6 @@
+{
+  "name": "Premium Membership India",
+  "description": "A premium membership pricing plans and checkout portal with integrated Razorpay payment gateway simulation and test logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
